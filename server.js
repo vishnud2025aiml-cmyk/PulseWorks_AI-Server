@@ -11,7 +11,7 @@ const admin_routes = require("./routes/admin.routes");
 const app=express();
 
 app.use(cors({
-  origin:"http://localhost:5173",
+  origin:"http://localhost:5173" || "https://pulseworks-ai-client-pa47.netlify.app/",
   credentials:true
 }));
 
