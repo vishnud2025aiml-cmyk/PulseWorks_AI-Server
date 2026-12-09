@@ -3,8 +3,6 @@
 **/dist-ssr/
 **/.env
 **/.env.*
-!**/.env.example
 **/*.local
 **/*.log
-backend/uploads/
 .DS_Store
